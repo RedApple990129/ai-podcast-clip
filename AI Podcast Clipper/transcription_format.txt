@@ -1,0 +1,37 @@
+{
+'text': " So this is a project for the school for helping students and parents to find some other "
+"ways to notify them besides the email. Because the teacher will be keeping uploading information to "
+"Google Classroom and Gmail only. Yeah, but the notification is over Gmail again. So they don't read "
+"the email. So it's a constant problem that they have. No, I'm a parent of the school that is having "
+"this problem. And this is a school project of my kid for helping the school. And I'm helping him. "
+"Okay, so there you go issues. No, that's part of what you have to build. I can provide you a "
+"server where you can upload a PHP project. And as any subdomains you need, I understand you need a "
+"subdomain for the initial authentication and another subdomain for the response or call back from "
+"Google, I think. I can even share.", 
+'segments': [
+    {
+        'id': 0, 
+        'seek': 0, 
+        'start': 0.0, 
+        'end': 4.76, 
+        'text': ' So this is a project for the school', 
+        'tokens': [50364, 407, 341, 307, 257, 1716, 337, 264, 1395, 50602], 
+        'temperature': 0.0, 
+        'avg_logprob': -0.1904813189839208, 
+        'compression_ratio': 1.426356589147287, 
+        'no_speech_prob': 0.012712858617305756
+    }, 
+    {
+        'id': 1, 
+        'seek': 0, 
+        'start': 4.76, 
+        'end': 9.6, 
+        'text': ' for helping students and parents', 
+        'tokens': [50602, 337, 4315, 1731, 293, 3152, 50844], 
+        'temperature': 0.0, 
+        'avg_logprob': -0.1904813189839208, 
+        'compression_ratio': 1.426356589147287, 
+        'no_speech_prob': 0.012712858617305756
+    }, 
+]
+}
